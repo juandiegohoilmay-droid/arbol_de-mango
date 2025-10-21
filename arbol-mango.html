@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Árbol de Mango</title>
+  <style>
+    :root {
+      --accent: #2e7d32;
+      --bg: #f4f8f3;
+      --text: #222;
+      --card: #fff;
+      --muted: #555;
+      font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      position: relative;
+      text-align: center;
+      color: white;
+      background: url("https://upload.wikimedia.org/wikipedia/commons/9/90/Mango_fruit.jpg") center/cover no-repeat;
+      padding: 100px 20px;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.6rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-top: 8px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: -30px auto 40px;
+      padding: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-top: 0;
+    }
+
+    ul {
+      margin: 10px 0 10px 20px;
+    }
+
+    /* Estilo para imágenes desplegables */
+    details {
+      margin-top: 10px;
+      background: #f6faf6;
+      border: 1px solid #d8e6d8;
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      color: var(--accent);
+      outline: none;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      header p { font-size: 1rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Árbol de Mango</h1>
+    <p>Origen, cultivo, usos y curiosidades</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Resumen</h2>
+      <p>El árbol de mango (<em>Mangifera indica L.</em>) es una especie tropical muy apreciada por su fruto dulce y nutritivo. Se cultiva en diversas regiones cálidas del mundo y es reconocido por su longevidad y su valor económico y cultural.</p>
+      <details>
+        <summary>Ver imágenes del árbol y sus frutos</summary>
+        <div class="gallery">
+          <img src="imaj/arbol.jpeg" alt="Árbol de mango con frutos">
+          <img src="imaj/frutos maduros de mango.jpg" alt="Frutos maduros de mango">
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Origen</h2>
+      <p>El mango es originario del sur de Asia, principalmente de la India, Birmania y Bangladesh. Desde hace más de 4000 años ha sido cultivado y venerado como “el rey de las frutas”.</p>
+      <details>
+        <summary>Ver imágenes de su origen</summary>
+        <div class="gallery">
+          <img src="imaj/mango en arbol.jpeg" alt="Mango en árbol">
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Ubicación y Distribución</h2>
+      <p>Actualmente, el mango se cultiva en casi todas las regiones tropicales del planeta. En América Latina prospera en zonas cálidas y húmedas, especialmente en México, Colombia, Venezuela y Brasil.</p>
+      <details>
+        <summary>Ver imágenes de plantaciones</summary>
+        <div class="gallery">
+          <img src="imaj/arbol de mango en plantacion.jpeg" alt="Árbol de mango en plantación">
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Cultivo</h2>
+      <p>El árbol de mango requiere suelos profundos y bien drenados. Prefiere temperaturas cálidas y mucho sol. Se propaga por injerto o semilla y puede tardar entre 3 y 6 años en dar fruto.</p>
+      <details>
+        <summary>Ver imágenes del cultivo</summary>
+        <div class="gallery">
+          <img src="imaj/planton.jpeg" alt="Plántula de mango">
+          <img src="imaj/floracion.jpeg" alt="Floración del árbol de mango">
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Usos</h2>
+      <p>El fruto se consume fresco, en jugos, mermeladas y postres. También se utilizan las hojas y la corteza con fines medicinales por sus propiedades antioxidantes y digestivas.</p>
+      <details>
+        <summary>Ver ejemplos de productos derivados</summary>
+        <div class="gallery">
+          <img src="imaj/jugo natural de mango.jpg" alt="Jugo natural de mango">
+          <img src="imaj/postre.jpeg" alt="Postre elaborado con mango">
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Datos interesantes</h2>
+      <ul>
+        <li><strong>Altura:</strong> entre 10 y 30 metros, con copa amplia.</li>
+        <li><strong>Hojas:</strong> verdes brillantes; las nuevas son rojizas.</li>
+        <li><strong>Floración:</strong> miles de flores pequeñas en panículas.</li>
+        <li><strong>Fruto:</strong> carnoso, de color verde, amarillo o rojizo.</li>
+        <li><strong>Beneficios:</strong> rico en vitaminas A, C y E; fortalece el sistema inmune y mejora la digestión.</li>
+      </ul>
+      <details>
+        <summary>Ver imágenes del fruto</summary>
+        <div class="gallery">
+          <img src="imaj/rodajas de mango fresco.jpeg" alt="Rodajas de mango fresco">
+          <img src="imaj/mango entero y cortado.jpeg" alt="Mango entero y cortado">
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Árbol de Mango — Información general sobre <em>Mangifera indica</em>.</p>
+  </footer>
+</body>
+</html>
